@@ -1,0 +1,217 @@
+.preview-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.preview-header {
+  padding: 1.5rem;
+  border-bottom: 1px solid #d4c5f0;
+  background-color: #faf9ff;
+  box-shadow: 0 2px 4px rgba(138, 43, 226, 0.05);
+}
+
+.preview-header h2 {
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin: 0;
+  color: #8A2BE2;
+}
+
+.preview-content {
+  flex: 1;
+  padding: 2rem;
+  overflow-y: auto;
+  color: #2d1b4e;
+  line-height: 1.7;
+  background-color: #ffffff;
+}
+
+.preview-content::-webkit-scrollbar {
+  width: 10px;
+}
+
+.preview-content::-webkit-scrollbar-track {
+  background: #f5f3ff;
+}
+
+.preview-content::-webkit-scrollbar-thumb {
+  background: #b8a3d9;
+  border-radius: 5px;
+}
+
+.preview-content::-webkit-scrollbar-thumb:hover {
+  background: #9b7fc7;
+}
+
+/* Markdown stillari */
+.preview-content h1,
+.preview-content h2,
+.preview-content h3,
+.preview-content h4,
+.preview-content h5,
+.preview-content h6 {
+  color: #8A2BE2;
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+  font-weight: 600;
+}
+
+.preview-content h1 {
+  font-size: 2rem;
+  border-bottom: 2px solid #d4c5f0;
+  padding-bottom: 0.5rem;
+}
+
+.preview-content h2 {
+  font-size: 1.75rem;
+  border-bottom: 1px solid #d4c5f0;
+  padding-bottom: 0.3rem;
+}
+
+.preview-content h3 {
+  font-size: 1.5rem;
+}
+
+.preview-content h4 {
+  font-size: 1.25rem;
+}
+
+.preview-content p {
+  margin: 1em 0;
+  color: #2d1b4e;
+}
+
+.preview-content a {
+  color: #8A2BE2;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: all 0.2s ease;
+  font-weight: 500;
+}
+
+.preview-content a:hover {
+  color: #7B1FA2;
+  border-bottom-color: #8A2BE2;
+}
+
+.preview-content code {
+  background-color: #f0e5ff;
+  color: #8A2BE2;
+  padding: 0.2em 0.4em;
+  border-radius: 4px;
+  font-size: 0.9em;
+  font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', 'Consolas', 'source-code-pro', monospace;
+  font-weight: 500;
+}
+
+.preview-content pre {
+  background-color: #f5f3ff;
+  padding: 1rem;
+  border-radius: 8px;
+  overflow-x: auto;
+  border-left: 4px solid #8A2BE2;
+  margin: 1.5em 0;
+  box-shadow: 0 2px 4px rgba(138, 43, 226, 0.1);
+}
+
+.preview-content pre code {
+  background-color: transparent;
+  color: #2d1b4e;
+  padding: 0;
+}
+
+.preview-content blockquote {
+  border-left: 4px solid #8A2BE2;
+  padding-left: 1rem;
+  margin: 1.5em 0;
+  color: #6b5b95;
+  font-style: italic;
+  background-color: #f5f3ff;
+  padding: 1rem;
+  border-radius: 6px;
+}
+
+.preview-content ul,
+.preview-content ol {
+  margin: 1em 0;
+  padding-left: 2em;
+}
+
+.preview-content li {
+  margin: 0.5em 0;
+  color: #2d1b4e;
+}
+
+.preview-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5em 0;
+}
+
+.preview-content th,
+.preview-content td {
+  border: 1px solid #d4c5f0;
+  padding: 0.75rem;
+  text-align: left;
+}
+
+.preview-content th {
+  background-color: #f0e5ff;
+  color: #8A2BE2;
+  font-weight: 600;
+}
+
+.preview-content td {
+  background-color: #faf9ff;
+}
+
+.preview-content hr {
+  border: none;
+  border-top: 2px solid #d4c5f0;
+  margin: 2em 0;
+}
+
+.preview-content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin: 1.5em 0;
+}
+
+.preview-content strong {
+  color: #8A2BE2;
+  font-weight: 600;
+}
+
+.preview-content em {
+  color: #6b5b95;
+  font-style: italic;
+}
+
+.preview-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #9b8db3;
+  font-size: 1.1rem;
+}
+
+/* Responsive dizayn */
+@media (max-width: 768px) {
+  .preview-container {
+    min-height: 30vh;
+  }
+  
+  .preview-header {
+    padding: 1rem;
+  }
+  
+  .preview-content {
+    padding: 1.5rem;
+  }
+}
+
